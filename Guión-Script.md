@@ -25,9 +25,7 @@ El personaje murmura:*-Me van a cargar el muerto si me encuentran aquí...*
 **A partir de este punto se desbloquean los 2 primeros puzles y tiene libertad de encontrar la llave en el cadáver y salir en cualquier momento.**
 
 **Elementos interactivos puzles(permanentes)**
-- Cadáver (mientras registra el cadáver): *-No es nada personal*
-
-(Obtienes la llave para salir de la casa) *-Esta llave parece de la puerta principal*
+- Cadáver (mientras registra el cadáver): *-No es nada personal* (Obtienes la llave para salir de la casa) *-Esta llave parece de la puerta principal*
 Rejilla
 
 **Elementos interactivos de los 2 primeros puzles**
