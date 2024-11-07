@@ -70,6 +70,11 @@ El personaje murmura: *-Me van a cargar el muerto si me encuentran aquí...*
 
 #### ACTO 3
 
+**Una vez hecho los 4 puzles principales se desbloquea un cajón de la cocina, en ella se encuentra el destornillador necesario para abrir las rejillas del baño**
+
+**Elementos interactivos del puzle**
+
+
 ### ELEMENTOS INTERACTIVOS DURANTE TODO EL JUEGO:
 
 - Sofá: *-Que asco de sofá.*
