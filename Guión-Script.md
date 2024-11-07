@@ -37,13 +37,13 @@ El personaje murmura: *-Me van a cargar el muerto si me encuentran aquí...*
 
 **Primera foto encontrada (estantería o encimera):**
 
-    - Estanteria:
-      - (al interactuar con la esquina de la foto): *-Parece que alguien la ha roto por la mitad.*
-      - (al salir de la vista habiendo encontrado el trozo de foto): *-La otra mitad debe estar por aquí.*
+  - Estanteria:
+    - (al interactuar con la esquina de la foto): *-Parece que alguien la ha roto por la mitad.*
+    - (al salir de la vista habiendo encontrado el trozo de foto): *-La otra mitad debe estar por aquí.*
 
-    - Encimera:
-      - (se muestra la encimera de cerca con un trozo de foto): *-Parece que alguien la ha roto por la mitad.*
-      - (al salir de la vista habiendo encontrado el trozo de foto): *-La otra mitad debe estar por aquí.*
+  - Encimera:
+    - (se muestra la encimera de cerca con un trozo de foto): *-Parece que alguien la ha roto por la mitad.*
+    - (al salir de la vista habiendo encontrado el trozo de foto): *-La otra mitad debe estar por aquí.*
 
 **Segunda foto encontrada (estantería o encimera):**
 
