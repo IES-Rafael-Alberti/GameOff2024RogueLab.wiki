@@ -31,11 +31,11 @@ El personaje murmura: *-Me van a cargar el muerto si me encuentran aquí...*
 **Elementos interactivos de los 2 primeros puzles:**
 - Estantería (se muestra la estantería de cerca): *-Que raro, me suenan sus caras...*  
   - (inspecciona el primer cuadro: foto niño en el campo) *-Se le ven tan feliz...*
-  - (inspecciona el segundo cuadro: foto niño delante del orfanato) *-A este no se le ve más triste...*
-  - (inspecciona el tercer cuadro: esta son foto y con el cristal roto) *-¿Y este?* *-¿Qué es eso que asoma?*  (Se ve la esquina de una foto asomando por detrás)
-    - (al interactuar con la esquina de la foto) *-Parece que alguien la ha roto por la mitad*
-  - (al salir de la estantería habiendo visto el trozo de foto) *-La otra mitad debe estar por aquí*
-- Mesa salón
+  - (inspecciona el segundo cuadro: foto niño delante del orfanato) *-A este en cambio se le ve triste...*
+  - (inspecciona el tercer cuadro: esta sin foto y con el cristal roto) *-Este se ha roto...* *-¿Qué es eso que asoma?*  (Se ve la esquina de una foto asomando por detrás)
+    - (al interactuar con la esquina de la foto) *-Parece que alguien la ha roto por la mitad.*
+  - (al salir de la estantería habiendo visto el trozo de foto) *-La otra mitad debe estar por aquí.*
+- Mesa salón (se muestra la mesa de cerca con los trozos de un mapa roto): *-Parece que forma algún tipo de plano.*
 
 ### ELEMENTOS INTERACTIVOS DURANTE TODO EL JUEGO:
 
