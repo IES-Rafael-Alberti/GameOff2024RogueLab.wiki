@@ -1,6 +1,6 @@
 ## INICIO
 
-### GUIÓN
+### GUION
 
 #### ACTO 1
 
