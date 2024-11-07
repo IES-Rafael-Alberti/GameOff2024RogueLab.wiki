@@ -4,13 +4,10 @@ Empieza el jugador junto al sofá y dice: *-Ahh, Estoy hecho mierda. Necesito al
 
 
 **Libertad para moverse por el mapa hasta que entre a la habitación.** 
-Cuando entra a la habitación:
 
--!¿ QUÉ MIERDA ?! ¿QUÉ ES ESTO? ¿QUIÉN ES ESTE TÍO? ... Espera un momento, ¿DONDE COÑO ESTOY?
+Cuando entra a la habitación:*-!¿ QUÉ MIERDA ?! ¿QUÉ ES ESTO? ¿QUIÉN ES ESTE TÍO? ... Espera un momento, ¿DONDE COÑO ESTOY?*
 
-Se escucha la tele en el salón:
-
--¿Qué es ese ruido?
+Se escucha la tele en el salón:*-¿Qué es ese ruido?*
 
 
 *A partir de este punto se puede interactuar con la rendija del baño.
