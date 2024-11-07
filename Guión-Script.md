@@ -2,6 +2,8 @@
 
 ### GUIÓN:
 
+#### ACTO 1
+
 Empieza el personaje junto al sofá y dice: *-Ahh, Estoy hecho mierda. Necesito algo para este dolor de cabeza.*
 
 
@@ -55,9 +57,13 @@ El personaje murmura: *-Me van a cargar el muerto si me encuentran aquí...*
     - (se muestra la encimera de cerca con un trozo de foto): *-Esta parece la otra mitad de la foto.*
     - (al salir de la vista habiendo encontrado el trozo de foto, se muestran juntos los 2 trozos): *-Ese tal Mario, lleva la misma ropa que yo...* *-Él y Francesco parecen cercanos*
 
+
 - Mesa salón (se muestra la mesa de cerca con los trozos de un mapa roto): *-Parece que forma algún tipo de plano.*
   - (Una vez completado el puzle y salir de la vista): *-Parecen los planos de un robo.*
 
+**Elementos interactivos de los 2 puzles restantes**
+
+- 
 
 ### ELEMENTOS INTERACTIVOS DURANTE TODO EL JUEGO:
 
