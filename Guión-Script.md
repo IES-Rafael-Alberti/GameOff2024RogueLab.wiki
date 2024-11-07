@@ -68,11 +68,15 @@ El personaje murmura: *-Me van a cargar el muerto si me encuentran aquí...*
 - Caja fuerte (dentro de ella hay el arma del asesinato y elementos de valor del robo que se mencionó en la tele): *- *
 - Mesilla de noche derecha (Encima de ella se encuentra un DNI con supuesta información del cadáver de al lado): *- *
 
+**Si el jugador decide salir del piso después de hacer los puzles desbloquea el 2º final.**
+
+**En caso de salir antes de terminarlos todos, el jugador solo desbloquea el 1<sup>er<sup> final.**
+
 #### ACTO 3
 
-**Una vez hecho los 4 puzles principales se desbloquea un cajón de la cocina, en ella se encuentra el destornillador necesario para abrir las rejillas del baño**
+**Una vez hecho los 4 puzles principales se desbloquea un cajón de la cocina, en ella se encuentra el destornillador necesario para abrir las rejillas del baño.**
 
-**Elementos interactivos del puzle**
+**Elementos interactivos del puzle.**
 
 
 ### ELEMENTOS INTERACTIVOS DURANTE TODO EL JUEGO:
