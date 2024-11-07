@@ -1,6 +1,6 @@
 ## INICIO
 
-### GUIÓN:
+### GUIÓN
 
 #### ACTO 1
 
@@ -23,6 +23,7 @@ En el salón (Las noticias en la tele): *-Siguen las búsquedas de los 2 atracad
 
 El personaje murmura: *-Me van a cargar el muerto si me encuentran aquí...*
 
+#### ACTO 2
 
 **A partir de este punto se desbloquean los 2 primeros puzles y tiene libertad de encontrar la llave en el cadáver y salir en cualquier momento.**
 
@@ -57,13 +58,17 @@ El personaje murmura: *-Me van a cargar el muerto si me encuentran aquí...*
     - (se muestra la encimera de cerca con un trozo de foto): *-Esta parece la otra mitad de la foto.*
     - (al salir de la vista habiendo encontrado el trozo de foto, se muestran juntos los 2 trozos): *-Ese tal Mario, lleva la misma ropa que yo...* *-Él y Francesco parecen cercanos*
 
-
 - Mesa salón (se muestra la mesa de cerca con los trozos de un mapa roto): *-Parece que forma algún tipo de plano.*
   - (Una vez completado el puzle y salir de la vista): *-Parecen los planos de un robo.*
 
 **Elementos interactivos de los 2 puzles restantes**
 
-- 
+- Armario (dentro del armario se encontrará con una caja fuerte, la cual necesita de una clave): *- *
+- Mesilla de noche izquierda (en ella se encuentra el código necesario para abrir la caja fuerte): *- *
+- Caja fuerte (dentro de ella hay el arma del asesinato y elementos de valor del robo que se mencionó en la tele): *- *
+- Mesilla de noche derecha (Encima de ella se encuentra un DNI con supuesta información del cadáver de al lado): *- *
+
+#### ACTO 3
 
 ### ELEMENTOS INTERACTIVOS DURANTE TODO EL JUEGO:
 
@@ -72,4 +77,4 @@ El personaje murmura: *-Me van a cargar el muerto si me encuentran aquí...*
 - WC: *-Esperaré a un váter más limpio.*
 - Frigorífico: *-No es momento de tomarse una Monster.*
 - Televisor: *-La tele vuelve a no tener señal.*
-- Espejo: *-¿Quién soy?*
+- Espejo hasta terminar Acto 2: *-¿Quién soy yo?*
