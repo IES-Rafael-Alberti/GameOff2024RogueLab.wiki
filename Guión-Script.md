@@ -70,7 +70,7 @@ El personaje murmura: *-Me van a cargar el muerto si me encuentran aquí...*
 
 **Si el jugador decide salir del piso después de hacer los puzles desbloquea el 2º final.**
 
-**En caso de salir antes de terminarlos todos, el jugador solo desbloquea el 1<sup>er<sup> final.**
+**En caso de salir antes de terminarlos todos, el jugador solo desbloquea el 1<sup>er final.**
 
 #### ACTO 3
 
