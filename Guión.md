@@ -1,37 +1,38 @@
 ## INICIO
 
-Empieza el jugador junto al sofá y dice: *-Ahh, Estoy hecho mierda. Necesito algo para este dolor de cabeza.*
+Empieza el personaje junto al sofá y dice: *-Ahh, Estoy hecho mierda. Necesito algo para este dolor de cabeza.*
 
 
 **Libertad para moverse por el mapa hasta que entre a la habitación.** 
 
-Cuando entra a la habitación:*-!¿ QUÉ MIERDA ?! ¿QUÉ ES ESTO? ¿QUIÉN ES ESTE TÍO? ... Espera un momento, ¿DONDE COÑO ESTOY?*
+Cuando entra a la habitación el personaje se asusta:*-!¿ QUÉ MIERDA ?! ¿QUÉ ES ESTO? ¿QUIÉN ES ESTE TÍO?... Espera un momento, ¿DONDE COÑO ESTOY?*
 
 Se escucha la tele en el salón:*-¿Qué es ese ruido?*
 
 
-*A partir de este punto se puede interactuar con la rendija del baño.
+**A partir de este punto se puede interactuar con la rendija del baño.**
 
 
-Libertad hasta que vaya al salón:
+**Libertad hasta que vaya al salón.** 
 
-(Las noticias en la tele): -Siguen las busquedas de los 2 atracadores a los que se les relaciona con 15 asesinatos ... estas son las imagenes que nos ha proporcionado la policia... (Se verían borrosas las caras)
+En el salón (Las noticias en la tele): *-Siguen las búsquedas de los 2 atracadores a los que se les relaciona con 15 asesinatos... estas son las imágenes que nos ha proporcionado la policía...* (Se verían borrosas las caras)
 
--Me van a cargar el muerto si me encuentran aquí...
-
-
-*A partir de este punto se desbloquean los 2 primeros puzles y tiene libertad de encontrar la llave en el cadaver y salir en cualquier momento.
+El personaje murmura:*-Me van a cargar el muerto si me encuentran aquí...*
 
 
-Cosas con las que puede interactuar:
-- Estanteria
+**A partir de este punto se desbloquean los 2 primeros puzles y tiene libertad de encontrar la llave en el cadáver y salir en cualquier momento.**
+
+- Estantería
 Mesa salón
 Espejo
 Rendija
 Armario
-Cadaver
-Sofá
-Fregadero
-WC
-Frigorífico: - No es momento de tomarse una monster
-Televisor:
+Cadáver
+
+### Elementos interactivos del escenario:
+
+- Sofá: *-Que asco de sofá.*
+- Fregadero: *-Alguien no ha limpiado los platos.*
+- WC: *-Esperaré a un váter más limpio.*
+- Frigorífico: *-No es momento de tomarse una Monster.*
+- Televisor: *-La tele vuelve a no tener señal.*
