@@ -47,13 +47,13 @@ El personaje murmura: *-Me van a cargar el muerto si me encuentran aquí...*
 
 **Segunda foto encontrada (estantería o encimera):**
 
-    - Estanteria:
-      - (al interactuar con la esquina de la foto): *-Esta parece la otra mitad de la foto.*
+  - Estanteria:
+    - (al interactuar con la esquina de la foto): *-Esta parece la otra mitad de la foto.*
     - (al salir de la vista habiendo encontrado el trozo de foto, se muestran juntos los 2 trozos): *-Ese tal Mario, lleva la misma ropa que yo...* *-Él y Francesco parecen cercanos*
 
-    - Encimera:
-      - (se muestra la encimera de cerca con un trozo de foto): *-Esta parece la otra mitad de la foto.*
-      - (al salir de la vista habiendo encontrado el trozo de foto, se muestran juntos los 2 trozos): *-Ese tal Mario, lleva la misma ropa que yo...* *-Él y Francesco parecen cercanos*
+  - Encimera:
+    - (se muestra la encimera de cerca con un trozo de foto): *-Esta parece la otra mitad de la foto.*
+    - (al salir de la vista habiendo encontrado el trozo de foto, se muestran juntos los 2 trozos): *-Ese tal Mario, lleva la misma ropa que yo...* *-Él y Francesco parecen cercanos*
 
 - Mesa salón (se muestra la mesa de cerca con los trozos de un mapa roto): *-Parece que forma algún tipo de plano.*
   - (Una vez completado el puzle y salir de la vista): *-Parecen los planos de un robo.*
