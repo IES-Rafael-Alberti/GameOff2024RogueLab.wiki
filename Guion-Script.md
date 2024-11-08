@@ -74,7 +74,6 @@ El personaje murmura: *-Me van a cargar el muerto si me encuentran aquí...*
 - Caja fuerte (al interactuar: se muestra la pantalla para ingresar los números): *-Vamos *
   - Si acierta al poner el código: *-¡SÍ!* (Al abrirse la puerta de la caja) *-Espera, ¿qué?...* *-¿Son... las joyas robadas que han mencionado en las noticias?*
   - Si falla al poner el código: *-Debo haberme equivocado en algún número...*
-(dentro de ella hay el arma del asesinato y elementos de valor del robo que se mencionó en la tele): *- *
 
 - Mesita de noche izquierda (se muestra la mesita de cerca con el DNI supuesto del cadáver): *- *
 
