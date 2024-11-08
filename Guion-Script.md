@@ -27,11 +27,11 @@ El personaje murmura: *-Me van a cargar el muerto si me encuentran aquí...*
 
 ***A partir de este punto se desbloquean los 2 primeros puzles (mapa y fotos).**
 
-***A partir de este punto se desbloquea la interacción con el cadáver (obtienes la llave para salir).**
+***A partir de este punto se desbloquea la interacción con el cadáver (obtienes la llave para salir) y con la rejilla.**
 
 **Libertad para moverse por el mapa.** 
 
-**Elementos interactivos puzles(permanentes):**
+**Elementos interactivos puzles (permanentes):**
 - Cadáver (mientras registra el cadáver): *-No es nada personal*  (Obtienes la llave para salir de la casa): *-Esta llave parece de la puerta principal*
 - Rejilla (se muestra la rejilla de cerca): *-¿Quién habrá escondido unas pastillas ahí?*  (Si intenta abrirlo sin la herramienta/sale de la vista de la rejilla): *-Necesito algo para poder abrirlo*
 
@@ -40,6 +40,10 @@ El personaje murmura: *-Me van a cargar el muerto si me encuentran aquí...*
   - (inspecciona el primer cuadro: foto niño en el campo): *-Se le ven tan feliz...*
   - (inspecciona el segundo cuadro: foto niño delante del orfanato): *-A este en cambio se le ve triste...*
   - (inspecciona el tercer cuadro: esta sin foto y con el cristal roto): *-Este se ha roto...* *-¿Qué es eso que asoma?*  (Se ve la esquina de una foto asomando por detrás)
+    - Si es el primer trozo encontrado:
+      - (al interactuar con la esquina de la foto): *-Parece que alguien la ha roto por la mitad.*
+      - (al salir de la vista habiendo encontrado el trozo de foto): *-La otra mitad debe estar por aquí.*
+
 - Encimera (se ve desde la vista topdown la mitad de una foto): *-Parece la mitad de una foto.*
 
 *Primera foto encontrada (estantería o encimera):
