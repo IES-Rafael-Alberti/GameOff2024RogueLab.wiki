@@ -59,6 +59,8 @@ El personaje murmura: *-Me van a cargar el muerto si me encuentran aquí...*
 - Mesa salón (se muestra la mesa de cerca con los trozos de un mapa roto): *-Parece que forma algún tipo de plano.*
   - (Una vez completado el puzle y salir de la vista): *-Parecen los planos de un robo.*
 
+***A partir de este punto se desbloquean los 2 puzles restantes (Caja Fuerte y DNI).**
+
 **Elementos interactivos de los 2 puzles restantes**
 
 - Armario (dentro del armario se encontrará con una caja fuerte, la cual necesita de una clave): *- *
