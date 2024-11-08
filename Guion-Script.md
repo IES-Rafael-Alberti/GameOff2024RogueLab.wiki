@@ -43,24 +43,19 @@ El personaje murmura: *-Me van a cargar el muerto si me encuentran aquí...*
     - Si es el primer trozo encontrado:
       - (al interactuar con la esquina de la foto): *-Parece que alguien la ha roto por la mitad.*
       - (al salir de la vista habiendo encontrado el trozo de foto): *-La otra mitad debe estar por aquí.*
+    - Si es el segundo trozo encontrado:
+      - (al interactuar con la esquina de la foto): *-Esta parece la otra mitad de la foto.*
+      - (al salir de la vista habiendo encontrado el trozo de foto, se muestran juntos los 2 trozos): *-Ese tal Mario, lleva la misma ropa que yo...* *-Él y Francesco parecen cercanos*
 
-- Encimera (se ve desde la vista topdown la mitad de una foto): *-Parece la mitad de una foto.*
+- Encimera (se muestra la encimera de cerca): *-Parece la mitad de una foto.*
 
 *Primera foto encontrada (estantería o encimera):
-
-  - Estanteria:
-    - (al interactuar con la esquina de la foto): *-Parece que alguien la ha roto por la mitad.*
-    - (al salir de la vista habiendo encontrado el trozo de foto): *-La otra mitad debe estar por aquí.*
 
   - Encimera:
     - (se muestra la encimera de cerca con un trozo de foto): *-Parece que alguien la ha roto por la mitad.*
     - (al salir de la vista habiendo encontrado el trozo de foto): *-La otra mitad debe estar por aquí.*
 
 *Segunda foto encontrada (estantería o encimera):
-
-  - Estanteria:
-    - (al interactuar con la esquina de la foto): *-Esta parece la otra mitad de la foto.*
-    - (al salir de la vista habiendo encontrado el trozo de foto, se muestran juntos los 2 trozos): *-Ese tal Mario, lleva la misma ropa que yo...* *-Él y Francesco parecen cercanos*
 
   - Encimera:
     - (se muestra la encimera de cerca con un trozo de foto): *-Esta parece la otra mitad de la foto.*
