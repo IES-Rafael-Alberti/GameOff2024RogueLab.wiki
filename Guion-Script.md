@@ -63,10 +63,20 @@ El personaje murmura: *-Me van a cargar el muerto si me encuentran aquí...*
 
 **Elementos interactivos de los 2 puzles restantes**
 
-- Armario (dentro del armario se encontrará con una caja fuerte, la cual necesita de una clave): *- *
-- Mesilla de noche izquierda (en ella se encuentra el código necesario para abrir la caja fuerte): *- *
-- Caja fuerte (dentro de ella hay el arma del asesinato y elementos de valor del robo que se mencionó en la tele): *- *
-- Mesilla de noche derecha (Encima de ella se encuentra un DNI con supuesta información del cadáver de al lado): *- *
+- Armario (se muestra el interior del armario): 
+  - Si ha encontrado primero la caja fuerte: *-¿Y esto?* *-Parece que necesito un código para abrirla.*
+  - Si ha encontrado segundo la caja fuerte: *-*
+
+- Mesita de noche derecha (se muestra la mesita de cerca con el código de la caja fuerte):
+  - Si ha encontrado primero el código: *-Estos números... parecen un código para algo.*
+  - Si ha encontrado segundo el código: *-¿Podría ser?... Creo que es el código de la caja fuerte.*
+
+- Caja fuerte (al interactuar: se muestra la pantalla para ingresar los números): *-Vamos *
+  - Si acierta al poner el código: *-¡SÍ!* (Al abrirse la puerta de la caja) *-Espera, ¿qué?...* *-¿Son... las joyas robadas que han mencionado en las noticias?*
+  - Si falla al poner el código: *-Debo haberme equivocado en algún número...*
+(dentro de ella hay el arma del asesinato y elementos de valor del robo que se mencionó en la tele): *- *
+
+- Mesita de noche izquierda (se muestra la mesita de cerca con el DNI supuesto del cadáver): *- *
 
 **Si el jugador decide salir del piso después de hacer los puzles desbloquea el 2º final.**
 
