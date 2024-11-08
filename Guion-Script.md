@@ -17,15 +17,17 @@ Se escucha la tele en el salón: *-¿Qué es ese ruido?*
 ***A partir de este punto se puede interactuar con la rendija del baño.**
 
 
-**Libertad hasta que vaya al salón.** 
+**Libertad para moverse por el mapa hasta que interactúe con la televisión.** 
 
-En el salón (Las noticias en la tele): *-Siguen las búsquedas de los 2 atracadores a los que se les relaciona con 15 asesinatos... estas son las imágenes que nos ha proporcionado la policía...* (Se verían borrosas las caras)
+Al interactuar con la televisión (Las noticias sonando): *-Siguen las búsquedas de los 2 atracadores a los que se les relaciona con 15 asesinatos... estas son las imágenes que nos ha proporcionado la policía...* (Se verían borrosas las caras)
 
 El personaje murmura: *-Me van a cargar el muerto si me encuentran aquí...*
 
 #### ACTO 2
 
-***A partir de este punto se desbloquean los 2 primeros puzles y tiene libertad de encontrar la llave en el cadáver y salir en cualquier momento.**
+***A partir de este punto se desbloquean los 2 primeros puzles (mapa y fotos).**
+***A partir de este punto se desbloquea la interacción con el cadáver (obtienes la llave para salir).**
+**Libertad para moverse por el mapa.** 
 
 **Elementos interactivos puzles(permanentes):**
 - Cadáver (mientras registra el cadáver): *-No es nada personal*  (Obtienes la llave para salir de la casa): *-Esta llave parece de la puerta principal*
