@@ -38,7 +38,7 @@ El personaje murmura: *-Me van a cargar el muerto si me encuentran aquí...*
   - (inspecciona el tercer cuadro: esta sin foto y con el cristal roto): *-Este se ha roto...* *-¿Qué es eso que asoma?*  (Se ve la esquina de una foto asomando por detrás)
 - Encimera (se ve desde la vista topdown la mitad de una foto): *-Parece la mitad de una foto.*
 
-**Primera foto encontrada (estantería o encimera):**
+*Primera foto encontrada (estantería o encimera):
 
   - Estanteria:
     - (al interactuar con la esquina de la foto): *-Parece que alguien la ha roto por la mitad.*
@@ -48,7 +48,7 @@ El personaje murmura: *-Me van a cargar el muerto si me encuentran aquí...*
     - (se muestra la encimera de cerca con un trozo de foto): *-Parece que alguien la ha roto por la mitad.*
     - (al salir de la vista habiendo encontrado el trozo de foto): *-La otra mitad debe estar por aquí.*
 
-**Segunda foto encontrada (estantería o encimera):**
+*Segunda foto encontrada (estantería o encimera):
 
   - Estanteria:
     - (al interactuar con la esquina de la foto): *-Esta parece la otra mitad de la foto.*
