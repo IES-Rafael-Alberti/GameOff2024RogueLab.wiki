@@ -14,7 +14,7 @@ Cuando entra a la habitación el personaje se asusta: *-!¿ QUÉ MIERDA ?! ¿QU�
 Se escucha la tele en el salón: *-¿Qué es ese ruido?*
 
 
-**A partir de este punto se puede interactuar con la rendija del baño.**
+***A partir de este punto se puede interactuar con la rendija del baño.**
 
 
 **Libertad hasta que vaya al salón.** 
@@ -25,7 +25,7 @@ El personaje murmura: *-Me van a cargar el muerto si me encuentran aquí...*
 
 #### ACTO 2
 
-**A partir de este punto se desbloquean los 2 primeros puzles y tiene libertad de encontrar la llave en el cadáver y salir en cualquier momento.**
+***A partir de este punto se desbloquean los 2 primeros puzles y tiene libertad de encontrar la llave en el cadáver y salir en cualquier momento.**
 
 **Elementos interactivos puzles(permanentes):**
 - Cadáver (mientras registra el cadáver): *-No es nada personal*  (Obtienes la llave para salir de la casa): *-Esta llave parece de la puerta principal*
