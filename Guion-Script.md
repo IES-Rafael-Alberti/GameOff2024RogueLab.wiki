@@ -26,7 +26,9 @@ El personaje murmura: *-Me van a cargar el muerto si me encuentran aquí...*
 #### ACTO 2
 
 ***A partir de este punto se desbloquean los 2 primeros puzles (mapa y fotos).**
+
 ***A partir de este punto se desbloquea la interacción con el cadáver (obtienes la llave para salir).**
+
 **Libertad para moverse por el mapa.** 
 
 **Elementos interactivos puzles(permanentes):**
