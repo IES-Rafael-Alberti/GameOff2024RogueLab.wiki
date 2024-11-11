@@ -90,7 +90,7 @@ Suena el chirrido de una puerta abriéndose(forzamos al jugador a comprobar las 
 **Elementos interactivos del puzle.**
 - Tornillos (el jugador con el destornillador tiene que clickear en cada tornillo para sacarlos.)
 - Placa de la rejilla (una vez quitados los tornillos arrastrar la rejilla para poder acceder a las pastillas.)
--Pastillas (AL recoger las pastillas saltará un popup en el que se dará la opción de elegir entre tomarlas o no.)
+- Pastillas (AL recoger las pastillas saltará un popup en el que se dará la opción de elegir entre tomarlas o no.)
   - En caso de que no se desbloquea el 2º final automáticamente.
   - En caso de que sí, salta cinemática que da pie al 3<sup>er</sup> final. 
 
