@@ -35,7 +35,7 @@ El personaje murmura: *-Me van a cargar el muerto si me encuentran aquí...*
 - Cadáver (mientras registra el cadáver): *-No es nada personal*  (Obtienes la llave para salir de la casa): *-Esta llave parece de la puerta principal*
 - Rejilla (se muestra la rejilla de cerca): *-¿Quién habrá escondido unas pastillas ahí?*  (Si intenta abrirlo sin la herramienta/sale de la vista de la rejilla): *-Necesito algo para poder abrirlo*
   - Al abrirla se muestra la rejilla abierta (cuando interactúe con las pastillas): *-Necesito callar las voces...*
-    -Se muestran las pastillas con la rejilla difuminada de fondo
+    - Se muestran las pastillas con la rejilla difuminada de fondo
 
 **Elementos interactivos de los 2 primeros puzles:**
 - Estantería (se muestra la estantería de cerca): *-Que raro, me suenan sus caras...*  
@@ -77,8 +77,8 @@ El personaje murmura: *-Me van a cargar el muerto si me encuentran aquí...*
   - Si acierta al poner el código: *-¡SÍ!* (Al abrirse la puerta de la caja) *-Espera, ¿qué?...* *-¿Son... las joyas robadas que han mencionado en la tele?*
   - Si falla al poner el código: *-Debo haberme equivocado en algún número...*
 
-- Mesita de noche izquierda (se muestra la mesita de cerca con el DNI supuesto del cadáver):
-  -Se muestra el DNI supuestamente del cadáver: *-Entonces... este es Francesco.*
+- Mesita de noche izquierda (se muestra la mesita de cerca con el DNI borroso):
+  - Al interactuar (se muestra el DNI supuestamente del cadáver): *-Entonces... este es Francesco.*
 
 **Si el jugador decide salir del piso después de hacer los puzles desbloquea el 2º final.**
 
@@ -88,12 +88,11 @@ El personaje murmura: *-Me van a cargar el muerto si me encuentran aquí...*
 
 **Una vez hecho los 4 puzles principales se desbloquea un cajón de la cocina, en ella se encuentra el destornillador necesario para abrir las rejillas del baño.**
 
-Suena el chirrido de una puerta abriéndose(forzamos al jugador a comprobar las puertas para que abra la de la cocina y recoja el destornillador): *- *
-
-**Elementos interactivos del puzle.**
-- Tornillos (el jugador con el destornillador tiene que clickear en cada tornillo para sacarlos.)
-- Placa de la rejilla (una vez quitados los tornillos arrastrar la rejilla para poder acceder a las pastillas.)
-- Pastillas (AL recoger las pastillas saltará un popup en el que se dará la opción de elegir entre tomarlas o no.)
+**Elementos interactivos del puzle:**
+- Cajón destornillador (al interactuar se muestra): *-Con esto puede que consiga abrir la rejilla.*
+- Tornillos (el jugador con el destornillador tiene que clicar en cada tornillo para sacarlos).
+- Placa de la rejilla (una vez quitados los tornillos tiene que clicar para quitar la rejilla y coger las pastillas).
+- Pastillas (Al recoger las pastillas saltará un pop-up en el que se dará la opción de elegir entre tomarlas o no).
   - En caso de que no se desbloquea el 2º final automáticamente.
   - En caso de que sí, salta cinemática que da pie al 3<sup>er</sup> final. 
 
@@ -105,3 +104,9 @@ Suena el chirrido de una puerta abriéndose(forzamos al jugador a comprobar las 
 - Frigorífico: *-No es momento de tomarse una Monster.*
 - Televisor: *-La tele vuelve a no tener señal.*
 - Espejo hasta terminar Acto 2: *-¿Quién soy yo?*
+
+### FINALES:
+
+**- Final 1:** Salir por la puerta antes de completar los 4 puzles.
+**- Final 2:** Salir por la puerta después de completar los 4 puzles.
+**- Final 3:** Tomarse las pastillas de la rejilla (cinemática del personaje recordando todo).
