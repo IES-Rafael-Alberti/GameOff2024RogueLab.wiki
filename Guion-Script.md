@@ -34,6 +34,8 @@ El personaje murmura: *-Me van a cargar el muerto si me encuentran aquí...*
 **Elementos interactivos puzles (permanentes):**
 - Cadáver (mientras registra el cadáver): *-No es nada personal*  (Obtienes la llave para salir de la casa): *-Esta llave parece de la puerta principal*
 - Rejilla (se muestra la rejilla de cerca): *-¿Quién habrá escondido unas pastillas ahí?*  (Si intenta abrirlo sin la herramienta/sale de la vista de la rejilla): *-Necesito algo para poder abrirlo*
+  - Al abrirla se muestra la rejilla abierta (cuando interactúe con las pastillas): *-Necesito callar las voces...*
+    -Se muestran las pastillas con la rejilla difuminada de fondo
 
 **Elementos interactivos de los 2 primeros puzles:**
 - Estantería (se muestra la estantería de cerca): *-Que raro, me suenan sus caras...*  
@@ -71,11 +73,12 @@ El personaje murmura: *-Me van a cargar el muerto si me encuentran aquí...*
   - Si ha encontrado primero el código: *-Estos números... parecen un código para algo.*
   - Si ha encontrado segundo el código: *-¿Podría ser?... Creo que es el código de la caja fuerte.*
 
-- Caja fuerte (al interactuar: se muestra la pantalla para ingresar los números): *-¿Vamos a ello!*
-  - Si acierta al poner el código: *-¡SÍ!* (Al abrirse la puerta de la caja) *-Espera, ¿qué?...* *-¿Son... las joyas robadas que han mencionado en las noticias?*
+- Caja fuerte (al interactuar: se muestra la pantalla para ingresar los números): *-!Vamos a ello!*
+  - Si acierta al poner el código: *-¡SÍ!* (Al abrirse la puerta de la caja) *-Espera, ¿qué?...* *-¿Son... las joyas robadas que han mencionado en la tele?*
   - Si falla al poner el código: *-Debo haberme equivocado en algún número...*
 
-- Mesita de noche izquierda (se muestra la mesita de cerca con el DNI supuesto del cadáver): *- *
+- Mesita de noche izquierda (se muestra la mesita de cerca con el DNI supuesto del cadáver):
+  -Se muestra el DNI supuestamente del cadáver: *-Entonces... este es Francesco.*
 
 **Si el jugador decide salir del piso después de hacer los puzles desbloquea el 2º final.**
 
