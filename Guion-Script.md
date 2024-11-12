@@ -78,7 +78,7 @@ El personaje murmura: *-Me van a cargar el muerto si me encuentran aquí...*
   - Si falla al poner el código: *-Debo haberme equivocado en algún número...*
 
 - Mesita de noche izquierda (se muestra la mesita de cerca con el DNI borroso):
-  - Al interactuar (se muestra el DNI supuestamente del cadáver): *-Entonces... este es Francesco.*
+  - Al interactuar (se muestra el DNI supuestamente del cadáver): *-Entonces... este cadáver... es Francesco.*
 
 **Si el jugador decide salir del piso después de hacer los puzles desbloquea el 2º final.**
 
@@ -86,7 +86,7 @@ El personaje murmura: *-Me van a cargar el muerto si me encuentran aquí...*
 
 #### ACTO 3
 
-**Una vez hecho los 4 puzles principales se desbloquea un cajón de la cocina, en ella se encuentra el destornillador necesario para abrir las rejillas del baño.**
+**Una vez hecho los 4 puzles principales se desbloquea un cajón de la cocina, en ella se encuentra el destornillador necesario para abrir la rejilla del baño.**
 
 **Elementos interactivos del puzle:**
 - Cajón destornillador (al interactuar se muestra): *-Con esto puede que consiga abrir la rejilla.*
@@ -108,5 +108,7 @@ El personaje murmura: *-Me van a cargar el muerto si me encuentran aquí...*
 ### FINALES:
 
 **- Final 1:** Salir por la puerta antes de completar los 4 puzles.
+
 **- Final 2:** Salir por la puerta después de completar los 4 puzles.
+
 **- Final 3:** Tomarse las pastillas de la rejilla (cinemática del personaje recordando todo).
