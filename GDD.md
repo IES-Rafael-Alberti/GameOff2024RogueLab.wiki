@@ -1,65 +1,48 @@
 # Secrets (GameOff 2024)
 
-- Thriller psicológico de misterio.
-- Resuelve el crimen y descubre quién eres.
-- Soluciona los puzles y acertijos para averiguar todo y salir.
+## Introducción
 
-## Identidad / Mantra
+Secrets (Nombre provisional) es un proyecto desarrollado para la Game Off 2024, una Jam que se organiza cada años donde participan diferentes desarrolladores, la gran mayoría principiantes. El objetivo es crear un juego en un mes con una temáticas elegida. En este caso 'Secrets'.
+En este caso, nuestro proyecto es un juego de suspense y misterio donde el jugador tendrá que escapar de un lugar resolviendo varios puzzles y acertijos.
 
-Thriller psicológico de misterio y rompecabezas.
+## Inspiración
 
-## Pilares de diseño
+**12 Minutes**
 
-- Thriller
-- Misterio
-- Puzles
+Un juego basado en cambiar el futuro donde mueres, o tu mujer muere o es llevada a prisión, etc... En él tendrás que descubrir que es lo que pasa y porque cada vez que algo sale mal el tiempo vuelve hacia atrás. Como si fuese el día de la marmota.
+
+**Corpse Party**
+
+Un juego de terror y gore donde unos alumnos viajan a otra dimensión de la escuela. Aquí todo es mucho más oscuro y lúgubre, lleno de fantasmas y criaturas que empiezan a matar a los alumnos. El objetivo es escapar de esta dimensión y volver a tu mundo original.
+
+## Experiencia del jugador
+
+En nuestro proyecto el jugador se encontrará en un apartamento pequeño donde tendrás que interactuar con él para ir descubriendo diferentes pistas y objetos para resolver los puzzles. Rompecabezas que poco a pocos irán desvelando la razón por la cual estás en ese piso y también que te ayudarán a escapar de él.
+
+## Plataformas
+
+El juego saldrá para ordenadores y navegador. Concretamente para Windows y Linux.
+
+## Software usado
+
+- Godot 4.3
+- Libresprite
+- FLStudio
+- Affinity Designer 2
 
 ## Género
 
 Thriller, rompecabezas, misterio
 
-## Historia
+## Audiencia dirigida
 
-Tras despertar en un apartamento no recuerdas quién eres y descubres que estás atrapado junto a un cadaver. Tu misión es salir del apartamento, desvelando los secretos que este oculta.
+El juego al tocar temas maduros y tener una perspectiva psicodélica sobre algunos temas, es evidente que el juego no es para todos los públicos. Eso, sumando a su lenguaje soez y posesión de sustancias. El juego está pensado para un público que sea mayoritariamente mayor de 16 años.
 
-## Mecánicas
+# Concepto
 
-- Movimiento top down libre en 2D.
-- Interacción con el escenario.
-- Diferentes acertijos y rompecabezas.
+## Gameplay
 
-## Moodboard/Bocetos/Artstyle
-
-![alt text](assets/image.png)![alt text](assets/image-1.png)
-
-## Juegos similares
-
-- 12 minutos
-- 60 seconds
-- Cluedo
-- Corpse party
-- Misao
-
-## Audiencia
-
-Fans de:
-
-- Puzles
-- Terror
-- Thriller
-- Misterio
-- Narrativa
-
-Jugadores casuales. Edades a partir de 16 años.
-
-## Plataformas
-
-Las plataformas a las que irá dirigido el proyecto serán principalmente Windows, Linux, Mac* y Web mediante WebGL.
-Para ordenador nos centraremos principalmente en teclado y ratón como periféricos de control principales.
-
-## Interfaz de usuario
-
-Interfaz de usuario mínima donde solo se mostrarán pequeños iconos de interacción.
+El jugador podrá moverse con completa libertad por el apartamento en una vista top-down. Podrá interactuar con casi todos los objetos del escenario para ir recogiendo pistas. Los rompecabezas tienen sus propia vista y jugabilidad para poder resolver puzzles y acertijos diferentes y que no todos sean iguales. Como por ejemeplo, un puzzle donde tienes arrastrar y soltar papeles para ordenarlos.
 
 ## Objetivos del juego
 
