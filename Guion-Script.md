@@ -1,8 +1,8 @@
-## INICIO
+# INICIO
 
-### GUION
+## GUION
 
-#### ACTO 1
+### ACTO 1
 
 Empieza el personaje junto al sofá y dice: *-Ahh, Estoy hecho mierda. Necesito algo para este dolor de cabeza.*
 
@@ -23,7 +23,7 @@ Al interactuar con la televisión (Las noticias sonando): *-Siguen las búsqueda
 
 El personaje murmura: *-Me van a cargar el muerto si me encuentran aquí...*
 
-#### ACTO 2
+### ACTO 2
 
 ***A partir de este punto se desbloquean los 2 primeros puzles (mapa y fotos).**
 
@@ -84,7 +84,7 @@ El personaje murmura: *-Me van a cargar el muerto si me encuentran aquí...*
 
 **En caso de salir antes de terminarlos todos, el jugador solo desbloquea el 1<sup>er</sup> final.**
 
-#### ACTO 3
+### ACTO 3
 
 **Una vez hecho los 4 puzles principales se desbloquea un cajón de la cocina, en ella se encuentra el destornillador necesario para abrir la rejilla del baño.**
 
@@ -96,7 +96,7 @@ El personaje murmura: *-Me van a cargar el muerto si me encuentran aquí...*
   - En caso de que no se desbloquea el 2º final automáticamente.
   - En caso de que sí, salta cinemática que da pie al 3<sup>er</sup> final. 
 
-### ELEMENTOS INTERACTIVOS DURANTE TODO EL JUEGO:
+## ELEMENTOS INTERACTIVOS DURANTE TODO EL JUEGO:
 
 - Sofá: *-Que asco de sofá.*
 - Fregadero: *-Alguien no ha limpiado los platos.*
@@ -105,7 +105,7 @@ El personaje murmura: *-Me van a cargar el muerto si me encuentran aquí...*
 - Televisor: *-La tele vuelve a no tener señal.*
 - Espejo hasta terminar Acto 2: *-¿Quién soy yo?*
 
-### FINALES:
+## FINALES:
 
 **- Final 1:** Salir por la puerta antes de completar los 4 puzles.
 
