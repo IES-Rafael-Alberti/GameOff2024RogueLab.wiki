@@ -53,7 +53,7 @@ El jugador podrá moverse con completa libertad por el apartamento en una vista 
 ## Concept Art
 
 Concepts arts de puzles, escenarios y personajes realizados durante el proceso de la creación del juego.
-![alt text](Concept_Art/Escenario_Blank.png)
+!(Concept_Art/Escenario_Blank.png)
 
 # Requerimientos del sistema
 
