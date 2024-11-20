@@ -50,7 +50,12 @@ El jugador podrá moverse con completa libertad por el apartamento en una vista 
 - Descubrir todos los finales.
 - Divertirse.
 
-## Requerimientos del sistema
+## Concept Art
+
+Concepts arts de puzles, escenarios y personajes realizados durante el proceso de la creación del juego.
+
+
+# Requerimientos del sistema
 
 - **Mínimos**
   - Windows 7
