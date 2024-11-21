@@ -54,13 +54,13 @@ El jugador podrá moverse con completa libertad por el apartamento en una vista 
 
 Concepts arts de puzles, escenarios y personajes realizados durante el proceso de la creación del juego.
 
-### Boceto original del escenario
+### Concept original del escenario
 ![](https://github.com/IES-Rafael-Alberti/GameOff2024RogueLab/blob/main/Concept%20Art/Boceto_Escenario.png)
 
 ### Proceso de creación del escenario
 ![](https://github.com/IES-Rafael-Alberti/GameOff2024RogueLab/blob/main/Concept%20Art/Escenario_Blank.png)
 
-### Bocetos de personajes
+### Concept de personajes
 ![](https://github.com/IES-Rafael-Alberti/GameOff2024RogueLab/blob/main/Concept%20Art/Boceto_Francesco.png)
 ![](https://github.com/IES-Rafael-Alberti/GameOff2024RogueLab/blob/main/Concept%20Art/Boceto_Francesco_Cuerpo_Ropa.png)
 ![](https://github.com/IES-Rafael-Alberti/GameOff2024RogueLab/blob/main/Concept%20Art/Boceto_Mario.png)
